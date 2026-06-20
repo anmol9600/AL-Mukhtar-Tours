@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Neue", Arial, sans-serif;
+  --font-serif: Georgia, serif;
+
+  --color-gold-300: #d6b87c;
+  --color-gold-400: #c5a059;
+  --color-gold-500: #ab8845;
+  --color-gold-600: #8c6f37;
+  --color-emerald-800: #08664e;
+  --color-emerald-900: #064e3b;
+  --color-ivory: #faf9f6;
+  --color-navy: #0a192f;
+  --color-ink: #1a1a1a;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-ivory);
+  color: var(--color-ink);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+}
+
+.pattern-bg {
+  background-image: radial-gradient(var(--color-emerald-900) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.hero-overlay {
+  background: linear-gradient(to right, rgba(0,0,0,0.8) 30%, rgba(0,0,0,0.3) 100%);
+}
+
+/* Hide scrollbar for gallery but keep functionality */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

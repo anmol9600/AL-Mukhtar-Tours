@@ -1,0 +1,8 @@
+{
+  "name": "Al-Mukhtar Tours",
+  "description": "Premium Umrah & Hajj Travel Website",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
